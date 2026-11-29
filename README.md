@@ -2,7 +2,7 @@
 
 **Speech systems can understand you and still do the wrong thing.** I research that gap: when a voice-driven system should trust its fast rule-based executor, and when it should hand the command to a language model.
 
-M.Tech CSE at Sharda University · research-leaning ML engineer · [portfolio](https://ashirbad2003-jpg.github.io) · [CV](https://ashirbad2003-jpg.github.io/assets/Ashirbad_Sai_CV.pdf) · ashirbadsai39@gmail.com
+M.Tech CSE at Sharda University · research-leaning ML engineer · [portfolio](https://ashirbad2003-jpg.github.io) · [LinkedIn](https://www.linkedin.com/in/ashirbad-sai-90b055363) · [CV](https://ashirbad2003-jpg.github.io/assets/Ashirbad_Sai_CV.pdf) · ashirbadsai39@gmail.com
 
 **Now:** the journal version of ARIA, with a fine-tuned LLM tier and Whisper large-v3, and a study on where hybrid Mamba-2 models should put their attention layers.
 
